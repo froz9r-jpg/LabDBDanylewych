@@ -1,0 +1,4 @@
+default:
+  SQLALCHEMY_DATABASE_URI: "mysql+pymysql://root:Igorhack13@localhost:3306/rozetka_lab4"
+  SQLALCHEMY_TRACK_MODIFICATIONS: false
+  JSON_AS_ASCII: false
